@@ -10,9 +10,9 @@ import (
 	"runtime"
 	"strings"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/cloud"
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/local"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/cloud"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/local"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // CreateFolder creates a folder during browse setup.

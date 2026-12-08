@@ -6,7 +6,7 @@ package box
 import (
 	"context"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // GetStorageInfo reports Box account quota from GET /users/me.

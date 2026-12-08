@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 func TestIsBlockedPath(t *testing.T) {

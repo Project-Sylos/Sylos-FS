@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/sdk"
-	"codeberg.org/Sylos/Sylos-FS/pkg/credentials"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Sylos-FS/pkg/credentials"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 func TestClassifySpectraErrorThrottle(t *testing.T) {

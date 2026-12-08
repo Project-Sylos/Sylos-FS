@@ -1,9 +1,9 @@
-module codeberg.org/Sylos/Sylos-FS
+module github.com/Project-Sylos/Sylos-FS
 
 go 1.25.8
 
 require (
-	codeberg.org/Sylos/Spectra v0.2.6
+	github.com/Project-Sylos/Spectra v0.2.6
 	github.com/pkg/sftp v1.13.10
 	golang.org/x/crypto v0.53.0
 	golang.org/x/oauth2 v0.36.0
@@ -37,4 +37,4 @@ require (
 	google.golang.org/protobuf v1.36.11 // indirect
 )
 
-replace codeberg.org/Sylos/Spectra => ../Spectra
+replace github.com/Project-Sylos/Spectra => ../Spectra

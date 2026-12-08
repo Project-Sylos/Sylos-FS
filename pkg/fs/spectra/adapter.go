@@ -11,9 +11,9 @@ import (
 	"sync"
 	"time"
 
-	"codeberg.org/Sylos/Spectra/sdk"
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/ctxstream"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/ctxstream"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // SpectraFS implements FSAdapter for Spectra filesystem simulator.

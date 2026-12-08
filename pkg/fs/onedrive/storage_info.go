@@ -6,7 +6,7 @@ package onedrive
 import (
 	"context"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // GetStorageInfo reports OneDrive quota via Microsoft Graph.

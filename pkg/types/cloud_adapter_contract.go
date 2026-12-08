@@ -26,6 +26,7 @@ type ClassifierFunc func(err error) FSErrorClassification
 //  6. Register ProviderID in Migration-Engine pkg/scaling/profile.go.
 //  7. Honor explicit RetryAfter from Classify — never downgrade to generic backoff only.
 //  8. Expose FSConcurrencyHint (ActiveWorkers) for ambiguous-error correlation.
-//  9. Implement FSStorageInfo (GetStorageInfo) — return Available=false when the
-//     provider has no portable free-space API (e.g. SFTP).
+//  9. Implement FSStorageInfo (GetStorageInfo) — return Available=false when
+//     capacity cannot be determined. SFTP should try OpenSSH statvfs, then a
+//     best-effort df estimate (Estimated=true); never invent numbers.
 type CloudAdapterChecklist struct{}

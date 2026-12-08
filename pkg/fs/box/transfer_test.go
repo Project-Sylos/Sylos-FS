@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"testing"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/optimeout"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/optimeout"
 )
 
 func TestIsTransientUploadErr(t *testing.T) {

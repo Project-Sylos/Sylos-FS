@@ -7,7 +7,7 @@ import (
 	"context"
 	"path/filepath"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // GetStorageInfo reports free/total capacity for path (or the adapter root when path is empty).

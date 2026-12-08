@@ -10,7 +10,7 @@ import (
 	"strings"
 	"sync"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/ctxstream"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/ctxstream"
 )
 
 const pendingFilePrefix = "pending:"

@@ -6,7 +6,7 @@ package cloud
 import (
 	"testing"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/credentials"
+	"github.com/Project-Sylos/Sylos-FS/pkg/credentials"
 )
 
 func TestStoredCredentialsRoundTrip(t *testing.T) {

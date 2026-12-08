@@ -12,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/cloud"
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/ctxstream"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/cloud"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/ctxstream"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // BoxFS implements FSAdapter for Box.

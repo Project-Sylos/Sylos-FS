@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/cloud"
+	"github.com/Project-Sylos/Sylos-FS/pkg/cloud"
 	"github.com/pkg/sftp"
 	"golang.org/x/crypto/ssh"
 )
@@ -115,4 +115,11 @@ func (c *Client) Close() error {
 
 func (c *Client) SFTP() *sftp.Client {
 	return c.sftp
+}
+
+func (c *Client) SSH() *ssh.Client {
+	if c == nil {
+		return nil
+	}
+	return c.ssh
 }

@@ -11,7 +11,7 @@ import (
 	"strings"
 	"sync"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // ErrNotRegularFile is returned by OpenRead/OpenWrite when the path is not a regular file

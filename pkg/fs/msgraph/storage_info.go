@@ -6,7 +6,7 @@ package msgraph
 import (
 	"context"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // GetStorageInfo reports Graph drive quota for the adapter's effective drive.

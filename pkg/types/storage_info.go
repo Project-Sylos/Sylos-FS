@@ -13,7 +13,10 @@ type StorageInfo struct {
 	TotalBytes int64  `json:"totalBytes,omitempty"`
 	UsedBytes  int64  `json:"usedBytes,omitempty"`
 	FreeBytes  int64  `json:"freeBytes,omitempty"`
-	Source     string `json:"source,omitempty"` // e.g. "statfs", "drive.about", "graph.quota"
+	Source     string `json:"source,omitempty"` // e.g. "statfs", "drive.about", "graph.quota", "sftp.statvfs"
+	// Estimated is true when values are best-effort (e.g. SFTP df fallback), not a
+	// provider account quota. UI should label these as rough estimates.
+	Estimated bool `json:"estimated,omitempty"`
 }
 
 // FSStorageInfo is implemented by adapters that can report storage capacity.

@@ -10,9 +10,9 @@ import (
 	"sync"
 	"time"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/cloud"
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/optimeout"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/cloud"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/optimeout"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 	"golang.org/x/oauth2"
 	"golang.org/x/oauth2/google"
 	"google.golang.org/api/drive/v3"

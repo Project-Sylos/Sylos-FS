@@ -53,8 +53,8 @@ import (
     "context"
     "io"
     "strings"
-    "codeberg.org/Sylos/Sylos-FS/pkg/fs"
-    "codeberg.org/Sylos/Sylos-FS/pkg/types"
+    "github.com/Project-Sylos/Sylos-FS/pkg/fs"
+    "github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // Create a service manager
@@ -103,7 +103,7 @@ result, pagination, err := manager.ListChildren(context.Background(), types.List
 ### Direct Adapter Usage
 
 ```go
-import "codeberg.org/Sylos/Sylos-FS/pkg/fs/local"
+import "github.com/Project-Sylos/Sylos-FS/pkg/fs/local"
 
 // Create a local filesystem adapter
 localFS, err := local.NewLocalFS("/path/to/root")
@@ -238,7 +238,7 @@ Common errors:
 
 ## Dependencies
 
-- `codeberg.org/Sylos/Spectra/sdk` - Spectra filesystem SDK
+- `github.com/Project-Sylos/Spectra/sdk` - Spectra filesystem SDK
 
 ## License
 

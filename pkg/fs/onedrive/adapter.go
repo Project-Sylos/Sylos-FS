@@ -9,9 +9,9 @@ import (
 	"fmt"
 	"io"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/cloud"
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/msgraph"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/cloud"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/msgraph"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // OneDriveFS implements FSAdapter for Microsoft OneDrive via Graph.

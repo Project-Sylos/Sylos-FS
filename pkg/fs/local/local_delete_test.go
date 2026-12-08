@@ -10,7 +10,7 @@ import (
 	"runtime"
 	"testing"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 func TestCreateAndDeleteFolder(t *testing.T) {

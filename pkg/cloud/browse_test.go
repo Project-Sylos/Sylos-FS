@@ -6,7 +6,7 @@ package cloud
 import (
 	"testing"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 func TestBrowseFolderSharedWithMe(t *testing.T) {

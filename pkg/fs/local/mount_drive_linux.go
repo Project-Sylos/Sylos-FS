@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // MountDrive mounts a block device using udisks2 (udisksctl).

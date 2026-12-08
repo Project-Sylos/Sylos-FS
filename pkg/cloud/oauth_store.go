@@ -3,7 +3,7 @@
 
 package cloud
 
-import "codeberg.org/Sylos/Sylos-FS/pkg/fs/msgraph"
+import "github.com/Project-Sylos/Sylos-FS/pkg/fs/msgraph"
 
 // StoredCredentialsFromOAuthTenant builds persisted credentials from a UI token POST.
 // For OneDrive/SharePoint, empty microsoft tenant uses the multi-tenant "common" endpoint.

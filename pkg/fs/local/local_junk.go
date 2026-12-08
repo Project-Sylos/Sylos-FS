@@ -6,7 +6,7 @@ package local
 import (
 	"strings"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // isSilentJunkBasename omits desktop metadata files even if somehow a directory.

@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/optimeout"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/optimeout"
 )
 
 const (

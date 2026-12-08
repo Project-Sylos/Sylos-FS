@@ -8,7 +8,7 @@ package local
 import (
 	"fmt"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 	"golang.org/x/sys/unix"
 )
 

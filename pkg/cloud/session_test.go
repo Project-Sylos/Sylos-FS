@@ -8,7 +8,7 @@ import (
 	"errors"
 	"testing"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 type policyTestFactory struct {

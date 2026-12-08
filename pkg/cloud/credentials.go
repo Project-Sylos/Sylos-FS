@@ -7,7 +7,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/credentials"
+	"github.com/Project-Sylos/Sylos-FS/pkg/credentials"
 )
 
 // StoredCredentials is persisted as JSON inside the encrypted migration DB. Access tokens must never be stored.

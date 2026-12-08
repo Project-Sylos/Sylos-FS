@@ -6,7 +6,7 @@ package types_test
 import (
 	"testing"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 func TestListChildrenBasePathPrefersParentPath(t *testing.T) {

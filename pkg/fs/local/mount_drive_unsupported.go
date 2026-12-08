@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"runtime"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // MountDrive mounts a block device on supported platforms.

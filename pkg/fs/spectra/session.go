@@ -10,8 +10,8 @@ import (
 	"os"
 	"sync"
 
-	"codeberg.org/Sylos/Spectra/sdk"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // SpectraSession manages a single Spectra SDK instance and provides adapters for it.

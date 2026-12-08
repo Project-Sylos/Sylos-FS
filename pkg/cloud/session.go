@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"sync"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // AdapterFactory builds provider-specific FSAdapter instances from a cloud session.

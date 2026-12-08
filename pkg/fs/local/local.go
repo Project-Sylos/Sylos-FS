@@ -14,9 +14,9 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/ctxstream"
-	"codeberg.org/Sylos/Sylos-FS/pkg/pathutil"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/ctxstream"
+	"github.com/Project-Sylos/Sylos-FS/pkg/pathutil"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // LocalFS implements types.FSAdapter for the local filesystem.

@@ -6,7 +6,7 @@ package dropbox
 import (
 	"context"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // GetStorageInfo reports Dropbox account quota via users/get_space_usage.

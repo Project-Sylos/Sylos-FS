@@ -6,7 +6,7 @@ package spectra
 import (
 	"context"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // SpectraFakeFreeBytes is the deterministic free space Spectra reports for UI/tests.

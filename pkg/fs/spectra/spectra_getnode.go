@@ -6,7 +6,7 @@ package spectra
 import (
 	"context"
 
-	"codeberg.org/Sylos/Spectra/sdk"
+	"github.com/Project-Sylos/Spectra/sdk"
 )
 
 func (s *SpectraFS) getNodeWithRetry(ctx context.Context, id string) (*sdk.Node, error) {

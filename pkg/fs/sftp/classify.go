@@ -10,7 +10,7 @@ import (
 	"strings"
 	"syscall"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 func classifySftpError(err error) types.FSErrorClassification {

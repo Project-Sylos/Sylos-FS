@@ -6,8 +6,8 @@ package types_test
 import (
 	"testing"
 
-	localfs "codeberg.org/Sylos/Sylos-FS/pkg/fs/local"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	localfs "github.com/Project-Sylos/Sylos-FS/pkg/fs/local"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 func TestListChildrenPaginationFromLocal(t *testing.T) {

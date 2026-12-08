@@ -6,7 +6,7 @@ package googledrive
 import (
 	"context"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 // GetStorageInfo reports Google Drive quota via about.get storageQuota.

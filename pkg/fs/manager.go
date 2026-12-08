@@ -12,11 +12,11 @@ import (
 	"strings"
 	"sync"
 
-	"codeberg.org/Sylos/Sylos-FS/pkg/cloud"
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/local"
-	"codeberg.org/Sylos/Sylos-FS/pkg/fs/spectra"
-	"codeberg.org/Sylos/Sylos-FS/pkg/pathutil"
-	"codeberg.org/Sylos/Sylos-FS/pkg/types"
+	"github.com/Project-Sylos/Sylos-FS/pkg/cloud"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/local"
+	"github.com/Project-Sylos/Sylos-FS/pkg/fs/spectra"
+	"github.com/Project-Sylos/Sylos-FS/pkg/pathutil"
+	"github.com/Project-Sylos/Sylos-FS/pkg/types"
 )
 
 var ErrServiceNotFound = fmt.Errorf("service not found")
